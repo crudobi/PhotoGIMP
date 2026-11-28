@@ -1135,7 +1135,7 @@
 # (action "script-fu-carve-it")
 # (action "layers-text-discard")
 # (action "filters-spiral")
-# (action "layers-lock-alpha")
+(action "layers-lock-alpha" "slash")
 # (action "edit-paste-as-new-image" "<Primary><Shift>v" "<Shift>Paste")
 # (action "script-fu-font-map")
 # end of shortcutsrc

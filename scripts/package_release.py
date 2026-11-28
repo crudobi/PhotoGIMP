@@ -61,6 +61,7 @@ PHOTOSHOP_SHORTCUTS: dict[str, tuple[str, ...]] = {
     "tools-transform-again": ("<Primary><Shift>t",),
     "tools-transform-duplicate": ("<Primary><Alt>t",),
     "tools-layer-scope-cycle": ("u",),
+    "layers-lock-alpha": ("slash",),
 }
 
 _ACTION_RE = re.compile(r'^\(action "([^"]+)"((?: "[^"]*")*)\)\s*$')
